@@ -16,6 +16,8 @@ CC BY-NC-SA   https://creativecommons.org/licenses/by-nc-sa/4.0/
 人物与音画
 
 两款游戏使用虚构的队名、球员及赛程。篮球主队金湾勇士 GOLDEN BAY 的配色取材于金州勇士，足球主队斯坦福 STAMFORD 的配色取材于切尔西。两款均为非官方作品。球员使用程序化骨骼模型。
-主菜单场馆全景、早期运动员概念图、原创队徽、球衣纹理和观众图集由 OpenAI Image Generation 生成。现场环境音由 Sound 生成，触球与交互音效实时合成。
+主菜单场馆全景、早期运动员概念图、原创队徽、球衣纹理和观众图集由 OpenAI Image Generation 生成。室内与室外观众反应、现场环境音由 Sound 生成，触球与交互音效实时合成。
 比赛渲染使用 Three.js。字体使用 Barlow Condensed 和 Noto Sans SC 中文子集。
-许可全文见 Three-MIT.txt、Barlow-OFL.txt 和 Noto-OFL.txt。
+奥克兰、纽约、芝加哥、伦敦、马德里等地的新场馆与周边街景为原创程序化模型，采用艺术化比例与细节。
+联网对战通过 WebRTC 发送操作与比赛状态。邀请链接使用 PeerJS 公共配对服务，手动局域网模式由双方自行交换连接信息。
+许可全文见 Three-MIT.txt、Barlow-OFL.txt、Noto-OFL.txt 和 Network-licenses.txt。
