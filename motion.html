@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN" data-site="football" data-sport="football">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#10161f">
+  <title>动作研究室 · KICK OFF · 足球 | RIVAL SPORTS</title>
+  <link rel="canonical" href="https://soccer.robertjin.com/motion.html">
+  <meta name="description" content="11 对 11 足球比赛、点球挑战和四队联赛。">
+  <meta property="og:title" content="动作研究室 · KICK OFF · 足球 | RIVAL SPORTS">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://soccer.robertjin.com/motion.html">
+  <meta property="og:image" content="https://soccer.robertjin.com/assets/football-jdI46lU5.png">
+  <meta property="og:description" content="11 对 11 足球比赛、点球挑战和四队联赛。">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="license" href="./credits.txt">
+  
+  <script type="module" crossorigin src="./assets/motion-B9CaGuhl.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+  <link rel="modulepreload" crossorigin href="./assets/paint-DQyS_2ru.js">
+  <link rel="stylesheet" crossorigin href="./assets/motion-Dss_fhFr.css">
+</head>
+<body>
+  <canvas id="stage" aria-label="三维运动员动作，可拖动旋转"></canvas>
+  <div class="light"></div>
+  <header>
+    <a class="brand" href="./" aria-label="返回主菜单">RIVAL<span>SPORTS</span></a>
+    <strong>动作研究室</strong>
+    <nav><button data-sport="basket">篮球</button><button data-sport="football">足球</button></nav>
+    <a class="exit" href="./" aria-label="返回主菜单"><span aria-hidden="true">×</span> <b>返回</b></a>
+  </header>
+  <main>
+    <div class="title"><small id="series"></small><h1 id="name"></h1><p id="desc"></p></div>
+    <div id="actions" role="group" aria-label="动作选择"></div>
+  </main>
+  <div class="orbit"><button id="angle" title="点击切换视角，也可拖动球员或滚轮缩放">↻ &nbsp;切换视角</button><button id="zoom">＋&nbsp; 近景</button></div>
+  <footer>
+    <button id="play" aria-label="暂停"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+    <div class="transport">
+      <span id="elapsed">0.00</span>
+      <div><i></i><input type="range" min="0" max="1000" value="0" id="seek" aria-label="动作进度"></div>
+      <span id="total"></span>
+    </div>
+    <button id="speed" aria-label="切换播放速度"></button>
+  </footer>
+</body></html>

@@ -1,0 +1,21 @@
+RIVAL SPORTS  /  FULL COURT  +  KICK OFF
+
+场馆模型
+
+Golden State Warriors Home Court — Wayne Pearce
+https://sketchfab.com/3d-models/golden-state-warriors-home-court-e5a11cec7785455da69919b4edf058e8
+CC BY 4.0   https://creativecommons.org/licenses/by/4.0/
+用户提供的 GLB 保留原文件。运行时校正坐标、比例、UV 和表面材质，补建篮板、计时器、篮圈与网、灯光和看台。
+
+Al Wakrah Stadium Worldcup 2022 — Ninh Phạm
+https://sketchfab.com/3d-models/al-wakrah-stadium-worldcup-2022-d7452e247d55493e8e6a9c086a4eafe6
+CC BY-NC-SA   https://creativecommons.org/licenses/by-nc-sa/4.0/
+从用户提供的 wc1.glb 生成比赛用场馆和观众排布，保留碗形看台、顶棚、外壳、场边席和原草坪网格。简化座椅，校准草坪标线与材质，另建球门、网、角旗与灯光。改编场馆沿用原署名、非商业和相同方式共享条件。
+场馆改编文件 wakrah.glb 和 rows.json 按 CC BY-NC-SA 4.0 共享。本站供免费非商业体验。原场地包含的队徽、广告和品牌图案归原权利人所有。
+
+人物与音画
+
+球队、球员、动作和交互界面为本项目原创。球员为程序化骨骼模型。
+主菜单两幅运动员图和观众图集由 OpenAI Image Generation 生成。现场环境音由 Sound 生成，触球与交互音效实时合成。
+比赛渲染使用 Three.js。字体使用 Barlow Condensed。
+许可全文见 Three-MIT.txt 和 Barlow-OFL.txt。
