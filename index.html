@@ -17,9 +17,9 @@
   <link rel="license" href="./credits.txt">
   <link rel="preload" as="image" href="./assets/football-V7c40sZr.webp">
   <link rel="icon" href="./rival.svg">
-  <script type="module" crossorigin src="./assets/game-C8YNKK3t.js"></script>
+  <script type="module" crossorigin src="./assets/game-DK_F0qCj.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/brand-B5c22v0a.js">
-  <link rel="stylesheet" crossorigin href="./assets/game-vov_bW2q-football-webp.css">
+  <link rel="stylesheet" crossorigin href="./assets/game-CHtxD_i_-football-webp.css">
 </head>
 <body data-screen="menu">
   <svg aria-hidden="true" width="0" height="0" style="position:absolute;width:0;height:0"><defs>
@@ -49,6 +49,7 @@
         <button data-action="football" class="tab" title="足球"><i data-icon="football"></i><span>足球</span></button>
       </nav>
       <div class="bar-tools">
+        <button data-action="history" id="archive" title="比赛记录" aria-label="比赛记录"><i data-icon="history"></i><span>比赛记录</span></button>
         <a href="./motion.html" id="motion" title="动作研究室" aria-label="动作研究室"><i data-icon="motion"></i><span>动作研究室</span></a>
         <button class="icon" data-action="sound" title="音效开关 (M)" aria-label="音效开关"></button>
         <button class="icon" data-action="settings" title="比赛设置" aria-label="比赛设置"><i data-icon="settings"></i></button>
@@ -60,17 +61,20 @@
       <button data-action="play"><i data-icon="play"></i><span id="playName">快速比赛</span></button>
       <button data-action="league"><i data-icon="league"></i><span>四队联赛</span></button>
       <button data-action="drill"><i data-icon="target"></i><span id="drill"></span></button>
-      <button data-action="history"><i data-icon="history"></i><span>比赛记录</span></button>
+      <button data-action="scenarios"><i data-icon="history"></i><span>决胜时刻</span></button>
     </div>
     <section id="matchup" aria-label="快速比赛对阵">
-      <button id="versus" data-action="opponent" title="切换客队" aria-label="切换客队"></button>
+      <button id="versus" data-action="clubs" title="球队与队服" aria-label="球队与队服"></button>
       <div class="fixture">
-        <button data-action="opponent" title="切换客队" class="swap"><i data-icon="swap"></i>切换对手</button>
+        <button data-action="clubs" class="catalog"><i data-icon="clubs"></i>选队</button>
+        <button data-action="opponent" title="切换客队 (O)" aria-label="切换客队" class="swap"><i data-icon="swap"></i></button>
+        <button data-action="duel" class="second"><i data-icon="seats"></i>双人对战</button>
         <button data-action="watch" class="watch"><i data-icon="watch"></i>观战</button>
       </div>
     </section>
     <div class="panorama">
-      <button id="ground" data-action="tour" title="进入 3D 场馆，拖动环视 (V)"><i data-icon="orbit"></i><span id="venue"></span><strong>场馆漫游</strong><i data-icon="forward"></i></button>
+      <button data-action="grounds" id="arena-select" aria-label="场馆与天气"><i data-icon="stadium"></i><span id="venue"></span><strong>场馆与天气</strong></button>
+      <button id="ground" data-action="tour" title="进入 3D 场馆，拖动环视 (V)"><i data-icon="orbit"></i><strong>漫游</strong><i data-icon="forward"></i></button>
       <button id="lights" title="暂停场馆动效" aria-label="暂停场馆动效"><i data-icon="pause"></i></button>
     </div>
     <footer>
@@ -86,6 +90,7 @@
     <button data-action="endTour"><i data-icon="back"></i>返回主页</button>
     <div><span id="tour-name"></span><small>拖动环视　·　上下调整机位</small></div>
     <aside>
+      <button data-action="tourOutside"><i data-icon="stadium"></i><span>外景</span></button>
       <button data-action="tourAuto" aria-label="暂停巡游"></button>
       <button data-action="tourLens"><i data-icon="orbit"></i><span>高位</span></button>
       <button data-action="kickoff"><i data-icon="play"></i>开始比赛</button>
