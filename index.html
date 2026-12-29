@@ -6,62 +6,73 @@
   <meta name="theme-color" content="#090c12">
   <title>KICK OFF · 足球 | RIVAL SPORTS</title>
   <link rel="canonical" href="https://soccer.robertjin.com/">
+  <link rel="preconnect" href="https://basketball.robertjin.com">
   <meta name="description" content="11 对 11 足球比赛、点球挑战和四队联赛。">
   <meta property="og:title" content="KICK OFF · 足球 | RIVAL SPORTS">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://soccer.robertjin.com/">
-  <meta property="og:image" content="https://soccer.robertjin.com/assets/football-jdI46lU5.webp">
+  <meta property="og:image" content="https://soccer.robertjin.com/assets/football-BL7705eS.webp">
   <meta property="og:description" content="11 对 11 足球比赛、点球挑战和四队联赛。">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="license" href="./credits.txt">
-  <link rel="preload" as="image" href="./assets/football-jdI46lU5.webp">
+  <link rel="preload" as="image" href="./assets/football-BL7705eS.webp">
   <link rel="icon" href="./rival.svg">
-  <script type="module" crossorigin src="./assets/game-DX5B9cca.js"></script>
+  <script type="module" crossorigin src="./assets/game-DdiuLugl.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
-  <link rel="stylesheet" crossorigin href="./assets/game-byvYmUIn-football-webp.css">
+  <link rel="stylesheet" crossorigin href="./assets/game-BmrJCQPb-football-webp.css">
 </head>
 <body data-screen="menu">
   <canvas id="pitch" aria-label="比赛场地"></canvas>
   <div id="vignette"></div>
   <main id="home">
     <div class="cover" id="coverF"></div>
-    <div class="shade"></div>
-    <header>
-      <div class="brand"><svg viewBox="0 0 58 47" fill="currentColor" aria-hidden="true"><path d="M1 12 12 1H50L57 9 50 25 39 29 50 45H33L18 20H39L42 12Z"/><path d="M14 18 23 33 18 45H3Z" class="accent"/></svg> RIVAL<span>SPORTS</span></div>
-      <nav>
-        <button data-action="basket" class="tab"><i data-icon="basket"></i>篮球</button>
-        <button data-action="football" class="tab"><i data-icon="football"></i>足球</button>
+    <div class="shade" aria-hidden="true"></div>
+    <div class="bench" aria-hidden="true">
+      <svg class="diagram" viewBox="0 0 460 380" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M-40 20H430V360H-40ZM50 21V360M50 69H267V271H50M50 143H142V197H50M96 129V211M150 69V57M200 69V57M150 271V283M200 271V283"/>
+        <path d="M50 42H184A160 160 0 1 1 184 338H50M267 128a42 42 0 0 1 0 84M96 129a41 41 0 0 1 0 82M430 122a48 48 0 0 0 0 96"/>
+        <path d="M267 128a42 42 0 0 0 0 84" stroke-dasharray="7 5"/><circle cx="106" cy="170" r="9"/>
+      </svg>
+    </div>
+    <div class="hem" aria-hidden="true"></div>
+    <h1 id="mark"></h1>
+    <header aria-label="项目与工具">
+      <nav aria-label="切换项目">
+        <button data-action="basket" class="tab" title="篮球"><i data-icon="basket"></i><span>篮球</span></button>
+        <button data-action="football" class="tab" title="足球"><i data-icon="football"></i><span>足球</span></button>
       </nav>
       <div class="bar-tools">
-        <a href="./motion.html" id="motion"><i data-icon="motion"></i>动作研究室</a>
+        <a href="./motion.html" id="motion" title="动作研究室" aria-label="动作研究室"><i data-icon="motion"></i><span>动作研究室</span></a>
         <button class="icon" data-action="sound" title="音效开关 (M)" aria-label="音效开关"></button>
         <button class="icon" data-action="settings" title="比赛设置" aria-label="比赛设置"><i data-icon="settings"></i></button>
         <button class="icon wide" data-action="full" title="全屏 (F)" aria-label="全屏"><i data-icon="full"></i></button>
       </div>
     </header>
-    <section class="hero">
-      <div class="eyebrow"><b class="slashes"></b><span id="edition"></span></div>
-      <h1><span id="head1"></span><span class="accent" id="head2"></span></h1>
-      <div class="location"><i data-icon="pin"></i><span id="venue"></span></div>
-      <div class="actions">
-        <button class="primary" data-action="play">开始比赛 <i data-icon="arrow"></i></button>
-        <button class="secondary" data-action="drill"><i data-icon="target"></i><span id="drill"></span></button>
+    <div class="modes" aria-label="比赛模式" role="group">
+      <div id="selector" aria-hidden="true"></div>
+      <button data-action="play"><span id="playName">快速比赛</span></button>
+      <button data-action="league"><span>四队联赛</span></button>
+      <button data-action="drill"><span id="drill"></span></button>
+      <button data-action="history"><span>比赛记录</span></button>
+    </div>
+    <section id="matchup" aria-label="快速比赛对阵">
+      <button id="versus" data-action="opponent" title="切换客队" aria-label="切换客队"></button>
+      <div class="fixture">
+        <button data-action="opponent" title="切换客队" class="swap"><i data-icon="swap"></i>切换对手</button>
+        <span id="venue"></span>
+        <button data-action="watch" class="watch"><i data-icon="watch"></i>观战</button>
       </div>
     </section>
-    <div id="matchup">
-      <button id="versus" data-action="opponent" aria-label="切换客队" title="切换客队"></button>
-      <button class="watch" data-action="watch"><i data-icon="watch"></i>观战</button>
-    </div>
     <footer>
-      <div class="hints"><span><kbd>←</kbd><kbd>→</kbd> 切换项目</span><span><kbd>ENTER</kbd> 开始比赛</span></div>
-      <div class="footlinks">
-        <button data-action="league"><i data-icon="league"></i>四队联赛</button>
-        <button data-action="history"><i data-icon="history"></i>比赛记录</button>
-        <button data-action="help"><i data-icon="gamepad"></i>操作指南</button>
-      </div>
+      <div class="hints"><span id="moveHint"></span><span><kbd>Enter</kbd> 确认</span></div>
+      <button data-action="help"><i data-icon="gamepad"></i>操作指南</button>
     </footer>
-    <div id="load" hidden><div><h2 id="load-title"></h2><div class="track"><div id="progress"></div></div><p id="load-text">正在布置场馆…</p><button data-action="menu" class="secondary" hidden>返回主菜单</button></div></div>
+    <div id="load" hidden>
+      <div class="walkout" aria-hidden="true"><div class="clubScreen homeSide"></div><div class="clubScreen awaySide"></div><div class="walkBadge"></div></div>
+      <div class="load-caption" role="status"><h2 id="load-title"></h2><p id="load-text">正在布置场馆…</p><div class="track"><div id="progress"></div></div><button data-action="menu" class="secondary" hidden>返回主菜单</button></div>
+    </div>
   </main>
+  <div id="stinger" aria-hidden="true" hidden><div></div><div></div><div></div><span></span></div>
   <div id="broadcast" hidden>
     <div class="hud" id="hud">
       <div id="bug"></div>
