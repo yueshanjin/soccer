@@ -17,9 +17,9 @@
   <link rel="license" href="./credits.txt">
   <link rel="preload" as="image" href="./assets/football-V7c40sZr.webp">
   <link rel="icon" href="./rival.svg">
-  <script type="module" crossorigin src="./assets/game-Dckvo1HO.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/brand-B5c22v0a.js">
-  <link rel="stylesheet" crossorigin href="./assets/game-Dsw0_ME_-football-webp.css">
+  <script type="module" crossorigin src="./assets/game-DW_Zv7jI.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/directions-WTDIdvH9.js">
+  <link rel="stylesheet" crossorigin href="./assets/game-CzpLNzeI-football-webp.css">
 </head>
 <body data-screen="menu">
   <svg aria-hidden="true" width="0" height="0" style="position:absolute;width:0;height:0"><defs>
@@ -67,6 +67,7 @@
       <div class="fixture">
         <button data-action="clubs" class="catalog"><i data-icon="clubs"></i>选队</button>
         <button data-action="opponent" title="切换客队 (O)" aria-label="切换客队" class="swap"><i data-icon="swap"></i></button>
+        <button id="skill-shortcut" data-action="levels" title="调整比赛难度" aria-haspopup="dialog"><i data-icon="level"></i><span></span></button>
         <button data-action="duel" class="second"><i data-icon="seats"></i>双人对战</button>
         <button data-action="watch" class="watch"><i data-icon="watch"></i>观战</button>
       </div>
@@ -81,6 +82,7 @@
       <button data-action="help"><i data-icon="gamepad"></i>操作指南</button>
     </footer>
     <div id="load" hidden>
+      <div class="broadcast-mark" aria-hidden="true"></div>
       <div class="walkout" aria-hidden="true"><div class="clubScreen homeSide"></div><div class="clubScreen awaySide"></div><div class="walkBadge"></div></div>
       <div class="load-caption" role="status"><h2 id="load-title"></h2><p id="load-text">正在布置场馆…</p><div class="track"><div id="progress"></div></div><button data-action="menu" class="secondary" hidden>返回主菜单</button></div>
     </div>
@@ -115,6 +117,8 @@
       <div id="training-tip"></div>
     </div>
     <div id="intro">
+      <div class="letterbox"></div><div class="letterbox"></div>
+      <div id="focus-name"></div>
       <div id="slate"></div>
       <button data-action="skip">跳过入场 <i data-icon="next"></i></button>
     </div>
@@ -155,6 +159,7 @@
     </div>
   </div>
   <div id="veil" hidden>
+    <div id="etching" aria-hidden="true"></div>
     <section id="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title"></section>
   </div>
 </body>
