@@ -17,9 +17,9 @@
   <link rel="license" href="./credits.txt">
   <link rel="preload" as="image" href="./assets/football-V7c40sZr.webp">
   <link rel="icon" href="./rival.svg">
-  <script type="module" crossorigin src="./assets/game-0hOQUuYv.js"></script>
+  <script type="module" crossorigin src="./assets/game-CZicef9w.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/brand-B5c22v0a.js">
-  <link rel="stylesheet" crossorigin href="./assets/game-C9Vi_-nv-football-webp.css">
+  <link rel="stylesheet" crossorigin href="./assets/game-CCsfOHE6-football-webp.css">
 </head>
 <body data-screen="menu">
   <svg aria-hidden="true" width="0" height="0" style="position:absolute;width:0;height:0"><defs>
@@ -49,6 +49,7 @@
         <button data-action="football" class="tab" title="足球"><i data-icon="football"></i><span>足球</span></button>
       </nav>
       <div class="bar-tools">
+        <button id="camera-menu" data-action="angles" aria-label="视角与转播"><i data-icon="lens"></i><span>视角与转播</span></button>
         <button data-action="history" id="archive" title="比赛记录" aria-label="比赛记录"><i data-icon="history"></i><span>比赛记录</span></button>
         <a href="./motion.html" id="motion" title="动作研究室" aria-label="动作研究室"><i data-icon="motion"></i><span>动作研究室</span></a>
         <button class="icon" data-action="sound" title="音效开关 (M)" aria-label="音效开关"></button>
@@ -100,8 +101,10 @@
   <div id="broadcast" hidden>
     <div class="hud" id="hud">
       <div id="bug"></div>
+      <div id="box-line" hidden><b></b><span>PTS<strong></strong></span><span>REB<strong></strong></span><span>AST<strong></strong></span></div>
       <div class="network">
         <b></b><em id="live">LIVE</em>
+        <button data-action="angles" id="camera-now" title="视角与转播 (I)" aria-label="视角与转播"><i data-icon="lens"></i></button>
         <button data-action="pause" title="暂停 (Esc)" aria-label="暂停"><i data-icon="pause"></i></button>
       </div>
       <div id="player"></div><div id="tips"></div>
