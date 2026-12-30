@@ -17,7 +17,7 @@
   <link rel="license" href="./credits.txt">
   <link rel="preload" as="image" href="./assets/football-V7c40sZr.webp">
   <link rel="icon" href="./rival.svg">
-  <script type="module" crossorigin src="./assets/game-DW_Zv7jI.js"></script>
+  <script type="module" crossorigin src="./assets/game-BnL7_ecO.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/directions-WTDIdvH9.js">
   <link rel="stylesheet" crossorigin href="./assets/game-CzpLNzeI-football-webp.css">
 </head>
@@ -146,10 +146,10 @@
         <button data-action="homeLens" title="重设构图" aria-label="重设构图"><i data-icon="target"></i></button>
       </div>
       <div class="film-bar">
-        <button data-action="priorFrame" aria-label="上一帧"><i data-icon="frame"></i></button>
+        <button data-action="priorFrame" aria-label="上一帧" aria-keyshortcuts="ArrowLeft A" title="上一帧　← / A"><i data-icon="frame"></i></button>
         <button data-action="freeze" id="freeze"></button>
-        <button data-action="nextFrame" aria-label="下一帧"><i data-icon="frame"></i></button>
-        <button data-action="speed" id="speed" title="回放速度 (S)">0.5×</button>
+        <button data-action="nextFrame" aria-label="下一帧" aria-keyshortcuts="ArrowRight D" title="下一帧　→ / D"><i data-icon="frame"></i></button>
+        <button data-action="speed" id="speed" aria-keyshortcuts="ArrowUp W ArrowDown S" title="回放速度　↑ ↓ / W S">0.5×</button>
         <div class="track"><input type="range" min="0" max="1000" value="0" id="scrub" aria-label="回放进度"><i id="impact"></i></div>
         <time id="elapsed"></time>
         <button data-action="camera" id="angle"></button>
