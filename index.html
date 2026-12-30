@@ -17,9 +17,9 @@
   <link rel="license" href="./credits.txt">
   <link rel="preload" as="image" href="./assets/football-V7c40sZr.webp">
   <link rel="icon" href="./rival.svg">
-  <script type="module" crossorigin src="./assets/game-D5gg5SIz.js"></script>
+  <script type="module" crossorigin src="./assets/game-BWBVoSNL.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/brand-B5c22v0a.js">
-  <link rel="stylesheet" crossorigin href="./assets/game-hOKuQDfQ-football-webp.css">
+  <link rel="stylesheet" crossorigin href="./assets/game-Ba3uSOrF-football-webp.css">
 </head>
 <body data-screen="menu">
   <svg aria-hidden="true" width="0" height="0" style="position:absolute;width:0;height:0"><defs>
@@ -121,14 +121,36 @@
       <div id="pad"><div></div></div><div id="touch-actions"></div>
     </div>
     <div id="film" hidden>
-      <div class="film-title"><i data-icon="replay"></i> INSTANT REPLAY</div>
-      <div class="film-bar">
-        <button data-action="freeze" id="freeze"></button>
-        <button data-action="speed" id="speed">0.5×</button>
-        <input type="range" min="0" max="1000" value="0" id="scrub" aria-label="回放进度">
-        <button data-action="camera" id="angle"></button>
-        <button data-action="exitReplay">退出回放</button>
+      <div id="reel-dissolve"></div>
+      <div class="film-title"><i data-icon="replay"></i><span id="film-name">INSTANT REPLAY</span><b id="clip-label"></b></div>
+      <div class="lens-tools">
+        <button data-action="orbit" title="摄影模式 (X)" aria-label="摄影模式" aria-pressed="false"><i data-icon="lens"></i><span>摄影</span></button>
+        <button data-action="clean" title="隐藏界面 (H)，再按 H 或轻触画面恢复" aria-label="隐藏界面"><i data-icon="clean"></i></button>
+        <button data-action="capture" title="保存无界面照片 (P)" aria-label="保存照片"><i data-icon="download"></i><span>存图</span></button>
       </div>
+      <div id="reel-calls" hidden>
+        <button data-action="prevClip" aria-label="上一段"><i data-icon="back"></i></button>
+        <span></span><button data-action="nextClip" aria-label="下一段"><i data-icon="forward"></i></button>
+      </div>
+      <div id="framing" hidden>
+        <button data-action="prevSubject" aria-label="上个目标"><i data-icon="back"></i></button>
+        <strong id="subject"></strong>
+        <button data-action="nextSubject" aria-label="下个目标"><i data-icon="forward"></i></button>
+        <button data-action="zoomOut" aria-label="拉远"><i data-icon="minus"></i></button>
+        <button data-action="zoomIn" aria-label="拉近"><i data-icon="plus"></i></button>
+        <button data-action="homeLens" title="重设构图" aria-label="重设构图"><i data-icon="target"></i></button>
+      </div>
+      <div class="film-bar">
+        <button data-action="priorFrame" aria-label="上一帧"><i data-icon="frame"></i></button>
+        <button data-action="freeze" id="freeze"></button>
+        <button data-action="nextFrame" aria-label="下一帧"><i data-icon="frame"></i></button>
+        <button data-action="speed" id="speed" title="回放速度 (S)">0.5×</button>
+        <div class="track"><input type="range" min="0" max="1000" value="0" id="scrub" aria-label="回放进度"><i id="impact"></i></div>
+        <time id="elapsed"></time>
+        <button data-action="camera" id="angle"></button>
+        <button data-action="exitReplay" aria-label="退出回放"><span>退出回放</span><i data-icon="close"></i></button>
+      </div>
+      <div id="snap-note" role="status" hidden></div>
     </div>
   </div>
   <div id="veil" hidden>
