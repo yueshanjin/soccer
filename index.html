@@ -17,9 +17,9 @@
   <link rel="license" href="./credits.txt">
   <link rel="preload" as="image" href="./assets/football-V7c40sZr.webp">
   <link rel="icon" href="./rival.svg">
-  <script type="module" crossorigin src="./assets/game-DDijfjkE.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/directions-DcC1fm6p.js">
-  <link rel="stylesheet" crossorigin href="./assets/game-BoUweNR2-football-webp.css">
+  <script type="module" crossorigin src="./assets/game-DpQ9BY3H.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/directions-Cvqtvpmj.js">
+  <link rel="stylesheet" crossorigin href="./assets/game-CdW_8ZMZ-football-webp.css">
 </head>
 <body data-screen="menu">
   <svg aria-hidden="true" width="0" height="0" style="position:absolute;width:0;height:0"><defs>
@@ -127,6 +127,20 @@
       <button id="touch-data" data-action="numbers" aria-label="比赛数据" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9m8 10V3m8 16v-6"/></svg>数据</button>
       <div id="pad"><div></div></div><div id="touch-actions"></div>
     </div>
+    <section id="tutorial" aria-label="新手教学" hidden>
+      <div class="teach-card">
+        <div class="teach-meta"><span>新手教学</span><span id="teach-step"></span><div class="teach-steps" aria-hidden="true"><i></i><i></i><i></i></div></div>
+        <div role="status" aria-atomic="true">
+          <div class="teach-row"><strong id="teach-title"></strong><span id="teach-action"></span></div>
+          <p id="teach-tip"></p>
+        </div>
+        <div id="teach-meter" aria-hidden="true"><i></i></div>
+      </div>
+      <div class="teach-nav">
+        <button data-action="skipTutorial" id="teach-skip"><kbd>Esc</kbd><span>跳过教学</span><i data-icon="next"></i></button>
+        <button data-action="retryTutorial" id="teach-again" hidden><i data-icon="replay"></i>再练一次</button>
+      </div>
+    </section>
     <div id="film" hidden>
       <div id="reel-dissolve"></div>
       <div class="film-title"><i data-icon="replay"></i><span id="film-name">INSTANT REPLAY</span><b id="clip-label"></b></div>
