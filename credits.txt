@@ -13,6 +13,20 @@ CC BY-NC-SA   https://creativecommons.org/licenses/by-nc-sa/4.0/
 从用户提供的 wc1.glb 生成比赛用场馆和观众排布，保留碗形看台、顶棚、外壳、场边席和原草坪网格。简化座椅，校准草坪标线与材质，另建球门、网、角旗与灯光。改编场馆沿用原署名、非商业和相同方式共享条件。
 场馆改编文件 wakrah.glb 和 rows.json 按 CC BY-NC-SA 4.0 共享。本站供免费非商业体验。原场地包含的队徽、广告和品牌图案归原权利人所有。
 
+比赛用球模型
+
+FIFA TRIONDA Ball World Cup 2026 — About PES (https://sketchfab.com/budioi9090)
+https://sketchfab.com/3d-models/fifa-trionda-ball-world-cup-2026-4c577717c59f44a882c48c5d8b5e41f8
+
+FIFA Club World Cup Ball Final 2025 — About PES (https://sketchfab.com/budioi9090)
+https://sketchfab.com/3d-models/fifa-club-world-cup-ball-final-2025-6c024fba7f724814a62f4688517a8798
+
+Adidas Teamgeist Ball (Germany 2006 Match Ball) — Armellino Raffaele (https://sketchfab.com/armellino.raffaele)
+https://sketchfab.com/3d-models/adidas-teamgeist-ball-germany-2006-match-ball-570b82c4391c49ddb1e471e6e55de9f4
+
+以上三款模型均采用 CC BY 4.0   https://creativecommons.org/licenses/by/4.0/
+RIVAL SPORTS 根据用户提供的 GLB 制作比赛版与菜单预览图，精简网格索引与纹理坐标，压缩贴图，调整材质和显示比例，并降低 Teamgeist 面数。原件保留不变。
+
 人物与音画
 
 两款游戏使用虚构的队名、球员及赛程。篮球主队金湾勇士 GOLDEN BAY 的配色取材于金州勇士，足球主队斯坦福 STAMFORD 的配色取材于切尔西。两款均为非官方作品。球员使用程序化骨骼模型。

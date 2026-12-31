@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#10161f">
+  <meta name="theme-color" content="#08090b">
   <link rel="icon" href="./rival.svg">
   <title>动作研究室 · THE SHED · 足球 | RIVAL SPORTS</title>
   <link rel="canonical" href="https://soccer.robertjin.com/motion.html">
@@ -17,10 +17,10 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="license" href="./credits.txt">
   
-  <script type="module" crossorigin src="./assets/motion-C_LYjDwm.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/directions-WTDIdvH9.js">
-  <link rel="modulepreload" crossorigin href="./assets/paint-CemDUQu3.js">
-  <link rel="stylesheet" crossorigin href="./assets/motion-CYufKI1j-football-webp.css">
+  <script type="module" crossorigin src="./assets/motion-DtLmqIBE.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/directions-DcC1fm6p.js">
+  <link rel="modulepreload" crossorigin href="./assets/athlete-B962x8xX.js">
+  <link rel="stylesheet" crossorigin href="./assets/motion-D1ibXMDt-football-webp.css">
 </head>
 <body>
   <canvas id="stage" aria-label="三维运动员动作，可拖动旋转"></canvas>
@@ -28,22 +28,46 @@
   <header>
     <a class="brand" href="./" aria-label="返回主菜单"></a>
     <strong>动作研究室</strong>
-    <nav><button data-sport="basket">篮球</button><button data-sport="football">足球</button></nav>
-    <a class="exit" href="./" aria-label="返回主菜单"><span aria-hidden="true">×</span> <b>返回</b></a>
+    <small>MOTION LAB</small>
+    <a class="exit" href="./" aria-label="返回主菜单"><svg viewBox="0 0 24 24"><path d="m10 5-7 7 7 7M3 12h18"/></svg>返回</a>
   </header>
+  <section class="profile" aria-label="演示球员">
+    <i aria-hidden="true"></i><div><small id="take"></small><strong id="profile"></strong></div>
+  </section>
+  <div class="orbit">
+    <button id="angle" title="切换视角，拖动画面可自由旋转" aria-label="切换视角">
+      <svg viewBox="0 0 24 24"><path d="M5 8C.4 10.4 1 15 8 16.6m-2.8-3.4L8.4 17l-4.3 2M19 8c5.3 3 3.4 7.3-3 8.6M12 6v13"/><path d="m9 8 3-3 3 3"/></svg>
+      <span>切换视角</span>
+    </button>
+    <button id="zoom" title="近景　↑ / W　　全身　↓ / S" aria-keyshortcuts="ArrowUp W ArrowDown S"><svg viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6M8 12h8"/><path class="plus" d="M12 8v8"/></svg><span>近景</span></button>
+  </div>
   <main>
-    <div class="title"><small id="series"></small><h1 id="name"></h1><p id="desc"></p></div>
-    <div id="actions" role="group" aria-label="动作选择"></div>
-  </main>
-  <section class="profile" aria-label="演示球员"><small id="take"></small><strong id="profile"></strong><span id="phase"></span></section>
-  <div class="orbit"><button id="angle" title="点击切换视角，也可拖动球员或滚轮缩放">↻ &nbsp;切换视角</button><button id="zoom" title="近景　↑ / W　　全身　↓ / S" aria-keyshortcuts="ArrowUp W ArrowDown S">＋ 近景</button></div>
-  <footer>
-    <button id="play" aria-label="暂停"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
-    <div class="transport">
-      <span id="elapsed">0.00</span>
-      <div><i></i><input type="range" min="0" max="1000" value="0" id="seek" aria-label="动作进度" title="逐帧查看　← → / A D" aria-keyshortcuts="ArrowLeft A ArrowRight D"></div>
-      <span id="total"></span>
+    <div class="title">
+      <div class="kicker"><span id="series"></span><span id="action-cn"></span><span id="phase"></span></div>
+      <h1 id="name"></h1><p id="desc"></p>
     </div>
-    <button id="speed" aria-label="切换播放速度"></button>
+    <div class="tools">
+      <button id="style" aria-keyshortcuts="P" title="切换扣篮方式 (P)" hidden>双手强扣</button>
+      <button id="contact" aria-keyshortcuts="T" title="定格关键帧 (T)" hidden>触球帧</button>
+    </div>
+  </main>
+  <footer>
+    <div class="strip">
+      <button class="prev" aria-label="上一个动作"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+      <div id="actions" role="group" aria-label="动作选择"></div>
+      <button class="next" aria-label="下一个动作"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+    </div>
+    <div class="transport">
+      <div class="clock"><span id="elapsed"></span><span id="total"></span></div>
+      <div class="ruler"><i></i><input type="range" min="0" max="1000" value="0" id="seek" aria-label="动作进度" title="逐帧查看　← → / A D" aria-keyshortcuts="ArrowLeft A ArrowRight D"></div>
+      <div class="frames"><span id="frame-count"></span><small>FRAME</small></div>
+    </div>
+    <div class="controls">
+      <button id="back" aria-label="上一帧" aria-keyshortcuts="A ArrowLeft"><svg viewBox="0 0 24 24"><path d="M5 5v14M19 5 9 12l10 7Z"/></svg></button>
+      <button id="play" aria-label="暂停"><svg viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+      <button id="next" aria-label="下一帧" aria-keyshortcuts="D ArrowRight"><svg viewBox="0 0 24 24"><path d="M19 5v14M5 5l10 7-10 7Z"/></svg></button>
+      <button id="speed" aria-label="切换播放速度"></button>
+    </div>
   </footer>
-</body></html>
+</body>
+</html>
