@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#090c12">
   <title>THE SHED · 足球 | RIVAL SPORTS</title>
   <link rel="canonical" href="https://soccer.robertjin.com/">
+  <link rel="manifest" href="./matchday.webmanifest">
   <link rel="preconnect" href="https://basketball.robertjin.com">
   <meta name="description" content="11 对 11 足球、联网对战、决胜时刻、点球大战、点球训练和四队联赛。">
   <meta property="og:title" content="THE SHED · 足球 | RIVAL SPORTS">
@@ -15,11 +16,12 @@
   <meta property="og:description" content="11 对 11 足球、联网对战、决胜时刻、点球大战、点球训练和四队联赛。">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="license" href="./credits.txt">
-  <link rel="preload" as="image" href="./assets/football-V7c40sZr.webp">
+  <link rel="preload" as="image" media="(any-pointer:coarse) and (max-width:600px),(any-pointer:coarse) and (max-height:600px)" href="./assets/football-V7c40sZr-phone.webp">
+  <link rel="preload" as="image" media="not all and (any-pointer:coarse), (min-width:601px) and (min-height:601px)" href="./assets/football-V7c40sZr.webp">
   <link rel="icon" type="image/svg+xml" sizes="any" href="./shed-17.svg">
-  <script type="module" crossorigin src="./assets/game-Dm6Cm_rN.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/ball-spin-BqB1zsBS.js">
-  <link rel="stylesheet" crossorigin href="./assets/game-Cx7-Es75-football-webp.css">
+  <script type="module" crossorigin src="./assets/game-Cjs08z5K.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/ball-spin-DubG3_fg.js">
+  <link rel="stylesheet" crossorigin href="./assets/game-BJ3yYH2n-football-webp.css">
 </head>
 <body data-screen="menu">
   <svg aria-hidden="true" width="0" height="0" style="position:absolute;width:0;height:0"><defs>
@@ -57,6 +59,7 @@
         <button data-action="full" title="全屏 (F)" aria-label="全屏" aria-keyshortcuts="F"><i data-icon="full"></i></button>
       </div>
     </header>
+    <span class="turn-phone"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="10" width="20" height="11" rx="2"/><path d="M18 14v3M6 8a7 7 0 0 1 11-4l2 2m-1-4 1 4-4 .5"/></svg>横置手机，视野更宽</span>
     <div class="modes" aria-label="比赛模式" role="group">
       <div id="selector" aria-hidden="true"></div>
       <button data-action="play"><i data-icon="play"></i><span class="start-type"><span id="playName">快速比赛</span><small id="match-location"></small></span></button>
@@ -127,11 +130,6 @@
     </div>
     <div id="touch" hidden>
       <div id="receivers" aria-hidden="true" hidden></div>
-      <button id="tilt" type="button" hidden aria-pressed="false">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10 4 8m16 8 2-2M2 10l2 2m16 0 2 2"/><g transform="rotate(17 12 12)"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></g></svg>
-        <span></span>
-      </button>
-      <div role="status" id="tilt-note" hidden></div>
       <button id="touch-data" data-action="numbers" aria-label="比赛数据" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9m8 10V3m8 16v-6"/></svg>数据</button>
       <div id="pad"><div></div></div><div id="touch-actions"></div>
     </div>
