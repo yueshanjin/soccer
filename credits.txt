@@ -53,13 +53,17 @@ RIVAL SPORTS 根据用户提供的 GLB 制作比赛版与菜单预览图，精�
   FootBall — kdilipramprasath (https://sketchfab.com/kdilipramprasath)
   https://sketchfab.com/3d-models/football-72a3f17f6d0245ef9b047ff813c6f647
 
-身体比例 · Limb cross-section measurements on two body meshes, retopologised procedurally
+身体比例 · Limb and torso cross-sections, retopologised procedurally
+  Basic Human Male — DNC44 (https://sketchfab.com/DNC44)
+  https://sketchfab.com/3d-models/basic-human-male-598d1d1866df48f999fabadb017429d1
+  First-Person Arm & Hand - Fingerless Gloves — Exactly (https://sketchfab.com/txyrm70)
+  https://sketchfab.com/3d-models/first-person-arm-hand-fingerless-gloves-1db487dc4cda4c2e93e79e7989eb587d
   Male_Skinny_Base_Mesh — Raj_Kumar_Jadhav (https://sketchfab.com/mynameisRJ)
   https://sketchfab.com/3d-models/male-skinny-base-mesh-395e9d2456ff41b38ae51d6b44fc6ac6
   MAURO ICARDI // The Galatasaray No. 9 — 6 (https://sketchfab.com/Atahan3D)
   https://sketchfab.com/3d-models/mauro-icardi-the-galatasaray-no-9-e0d70da10923428aa95c8ce9c862ce00
 
-衣料 · Jersey profile and seam studies
+衣料 · Measured jersey cuts, torso and shorts profiles, fold relief and seam studies
   Botafogo 1995 - Camisa Titular Listrada — vitorfarias (https://sketchfab.com/vitorfarias)
   https://sketchfab.com/3d-models/botafogo-1995-camisa-titular-listrada-1fa83da560d2433fa4bd7cb39c93b78d
   Camisa Internacional Retro Free — Tulio Portela (https://sketchfab.com/TulioPortela)
@@ -125,8 +129,8 @@ RIVAL SPORTS 根据用户提供的 GLB 制作比赛版与菜单预览图，精�
 
 装备库 / MATCHDAY LOCKER
 CC BY 4.0   https://creativecommons.org/licenses/by/4.0/
-球类经过材质、尺寸与网格适配。球鞋预览来自原模型，场上鞋型采用实测截面和重绘纹理。球衣按运动员骨架、队名与号码重新制版。
-Match balls use resized textures and simplified geometry. Shoe previews use the source models. Match footwear uses fitted lasts and new textures. Uniforms use new panels with squad names and numbers.
+球类经过材质、尺寸与网格适配。球鞋预览由原模型减面和重新打包，场上鞋型按原模型重建截面并投射鞋面纹理。球衣按运动员骨架、队名与号码重新制版。
+Match balls use resized textures and simplified geometry. Rotating previews use reduced meshes and repacked textures. Match footwear uses resampled surfaces and reprojected colour textures. Uniforms use new panels with squad names and numbers.
 
 ball-teamgeist   ·   Adidas Teamgeist Ball (Germany 2006 Match Ball) — Armellino Raffaele (https://sketchfab.com/armellino.raffaele)
 https://sketchfab.com/3d-models/adidas-teamgeist-ball-germany-2006-match-ball-570b82c4391c49ddb1e471e6e55de9f4
@@ -259,3 +263,63 @@ https://sketchfab.com/3d-models/uniformes-internacional-1f36dba81882462aa2694da6
 
 shoe-zebra   ·   yeezy boost 350 v2 zebra — SRUSH651 2th☑ (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
 https://sketchfab.com/3d-models/yeezy-boost-350-v2-zebra-f37e385be98c48c99cad6a53e2b29cdb
+
+shoe-force   ·   Air Force — matousekfoto (https://sketchfab.com/matousekfoto)
+https://sketchfab.com/3d-models/air-force-348c77822bff4de3b6df59839b2fd201
+
+shoe-blackvolt   ·   AIR FORCE 1 LOW OFF WHITE BLACK VOLT — SRUSH651 2th☑ (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
+https://sketchfab.com/3d-models/air-force-1-low-off-white-black-volt-97485eac131b4513b2f10e5131aa6dc9
+
+shoe-volt   ·   AIR FORCE 1 LOW VOLT — SRUSH651 2th☑ (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
+https://sketchfab.com/3d-models/air-force-1-low-volt-0c34b38624f748b880a21178e182fa20
+
+shoe-owchicago   ·   AIR JORDAN 1 OFF WHITE Chicago — SRUSH651 2th☑ (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
+https://sketchfab.com/3d-models/air-jordan-1-off-white-chicago-bb17faf8188148369ae4a535c0af863c
+
+shoe-unc   ·   AIR JORDAN 1 OFF WHITE UNC — SRUSH651 2th☑ (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
+https://sketchfab.com/3d-models/air-jordan-1-off-white-unc-88570f689ae844c682909d8f5efa83a1
+
+shoe-bredtoe   ·   Air Jordan 1 Retro High Bred Toe — SRUSH651 2th☑ (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
+https://sketchfab.com/3d-models/air-jordan-1-retro-high-bred-toe-fe36e9fced6d448c98a728437d2ebfaa
+
+shoe-triples   ·   Balenciaga Triple S — SRUSH651 2th☑ (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
+https://sketchfab.com/3d-models/balenciaga-triple-s-26428e31617c455aadfa48f5f6105524
+
+shoe-bred   ·   Jordan 4 reimagined bred — SRUSH651 2th☑ (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
+https://sketchfab.com/3d-models/jordan-4-reimagined-bred-6dbcc8c84c424800ba7815005c7533b4
+
+shoe-thunder   ·   Jordan 4 Thunder — SRUSH651 2th (https://sketchfab.com/KAYFLOCKA)
+https://sketchfab.com/3d-models/jordan-4-thunder-7e9ca1845e3e48caa791f60c4bb5e9d2
+
+shoe-paranoise   ·   Nike Air Force 1 Low G-Dragon Peaceminusone — SRUSH651 2th☑ (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
+https://sketchfab.com/3d-models/nike-air-force-1-low-g-dragon-peaceminusone-6d8ff38b85014177ad30f682cc70601f
+
+shoe-afwhite   ·   NIKE AIR FORCE 1 LOW WHITE gs — SRUSH651 2th☑ surreal rush (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
+https://sketchfab.com/3d-models/nike-air-force-1-low-white-gs-f1dd6acdd64a4333aba89d176b6e3d75
+
+shoe-airjordan   ·   Nike Air Jordan — Ar41k (https://sketchfab.com/ar41k)
+https://sketchfab.com/3d-models/nike-air-jordan-fd462c530d974f33a523d88a7562f1cf
+
+shoe-uptempo   ·   Nike Air Uptempo Sneaker(3D scanned, low poly) — WheelchairDrift (https://sketchfab.com/WheelchairDrift)
+https://sketchfab.com/3d-models/nike-air-uptempo-sneaker3d-scanned-low-poly-b147852f4b3f481aac7a4686b08cf43c
+
+shoe-hawaii   ·   Nike Dunk Hawaii - 6k triangles — ryanbair (https://sketchfab.com/ryanbair)
+https://sketchfab.com/3d-models/nike-dunk-hawaii-6k-triangles-5a631f5439764fa18cf465f4cf19338f
+
+shoe-lot50   ·   NIKE DUNK OFF WHITE LOW LOT 50 — SRUSH651 2th☑ (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
+https://sketchfab.com/3d-models/nike-dunk-off-white-low-lot-50-696c9e14a7b44cc7874cff79b636f438
+
+shoe-travis   ·   NIKE DUNK SB LOW TRAVIS SCOTT — SRUSH651 2th☑ (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
+https://sketchfab.com/3d-models/nike-dunk-sb-low-travis-scott-29349083109e4d42b4ede8cfa8c8e176
+
+shoe-blackcat   ·   Nike Jordan 4 Retro "Black Cat" — blarg (https://sketchfab.com/blarg1)
+https://sketchfab.com/3d-models/nike-jordan-4-retro-black-cat-74daa127306f4eb5bd6411042c75a287
+
+shoe-bandana   ·   Right Sneaker - Bandana Jay 11s Orange/Black — HumAi Club (https://sketchfab.com/2ndlr)
+https://sketchfab.com/3d-models/right-sneaker-bandana-jay-11s-orangeblack-0f39c9a71a48401c8fe52eff781d01ca
+
+shoe-vans   ·   Vans shoe — JW (https://sketchfab.com/CrossFireJW)
+https://sketchfab.com/3d-models/vans-shoe-1585e5837d034631a748d1a86a846782
+
+ball-hoop6   ·   Basketball — Marek Picheta (https://sketchfab.com/imarcos)
+https://sketchfab.com/3d-models/basketball-b7357866e35e4e1181e7488ae0577bdb
