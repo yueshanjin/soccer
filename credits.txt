@@ -122,3 +122,140 @@ RIVAL SPORTS 根据用户提供的 GLB 制作比赛版与菜单预览图，精�
   https://sketchfab.com/3d-models/basketball-19f76a0df81747369acf46406b36afa6
   Basketball — Lassi Kaukonen (https://sketchfab.com/thesidekick)
   https://sketchfab.com/3d-models/basketball-8d17cb0964334a6cbe4b0e293c238956
+
+装备库 / MATCHDAY LOCKER
+CC BY 4.0   https://creativecommons.org/licenses/by/4.0/
+球类经过材质、尺寸与网格适配。球鞋预览来自原模型，场上鞋型采用实测截面和重绘纹理。球衣按运动员骨架、队名与号码重新制版。
+Match balls use resized textures and simplified geometry. Shoe previews use the source models. Match footwear uses fitted lasts and new textures. Uniforms use new panels with squad names and numbers.
+
+ball-teamgeist   ·   Adidas Teamgeist Ball (Germany 2006 Match Ball) — Armellino Raffaele (https://sketchfab.com/armellino.raffaele)
+https://sketchfab.com/3d-models/adidas-teamgeist-ball-germany-2006-match-ball-570b82c4391c49ddb1e471e6e55de9f4
+
+ball-rihla   ·   Al Rihla - FIFA World Cup Qatar 2022 — Jesus Osco (https://sketchfab.com/gsus.vfx)
+https://sketchfab.com/3d-models/al-rihla-fifa-world-cup-qatar-2022-26f148946cd04c778f3d413adcd3cff8
+
+ball-prism   ·   FIFA_ World_ Cup_ Ball-official — nouredelm (https://sketchfab.com/nouredelm)
+https://sketchfab.com/3d-models/fifa--world--cup--ball-official-09db8a1202594abb946c1516a804875b
+
+ball-final25   ·   FIFA Club World Cup Ball Final 2025 — About PES (https://sketchfab.com/budioi9090)
+https://sketchfab.com/3d-models/fifa-club-world-cup-ball-final-2025-6c024fba7f724814a62f4688517a8798
+
+ball-trionda   ·   FIFA TRIONDA Ball World Cup 2026 — About PES (https://sketchfab.com/budioi9090)
+https://sketchfab.com/3d-models/fifa-trionda-ball-world-cup-2026-4c577717c59f44a882c48c5d8b5e41f8
+
+ball-rings   ·   fifa world cup ball — farhad.Guli (https://sketchfab.com/farhad.Guli)
+https://sketchfab.com/3d-models/fifa-world-cup-ball-45b805a34787410296ac766a2de3aec4
+
+ball-onyx   ·   FIFA WORLD CUP FOOTBALL BALL — m.akif.tns (https://sketchfab.com/m.akif.tns)
+https://sketchfab.com/3d-models/fifa-world-cup-football-ball-e22ee40495df4cd59465411f8f3d935c
+
+shoe-chicago   ·   2015 Jordan 1 high Chicago gs — SRUSH651 2th☑ (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
+https://sketchfab.com/3d-models/2015-jordan-1-high-chicago-gs-c0a3636268684bc3ae144d0d1799adfd
+
+ball-womens   ·   Adidas Women's Football — inciprocal (https://sketchfab.com/inciprocal.com)
+https://sketchfab.com/3d-models/adidas-womens-football-23fd201d84bd46faa5d906e0f24db903
+
+shoe-brooklyn   ·   AIR FORCE 1 LOW OFF WHITE BROOKLYN — SRUSH651 2th☑ (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
+https://sketchfab.com/3d-models/air-force-1-low-off-white-brooklyn-5180e0e213964fcaaa92545ae84e33e1
+
+shoe-complex   ·   AIR FORCE 1 LOW OFF WHITE COMPPLEXCON EXCLUSIVE — SRUSH651 2th☑ (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
+https://sketchfab.com/3d-models/air-force-1-low-off-white-compplexcon-exclusive-7dff688b39094ca5bb375c5f068c73cb
+
+shoe-mca   ·   AIR FORCE 1 LOW OFF WHITE MCA — SRUSH651 2th☑ (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
+https://sketchfab.com/3d-models/air-force-1-low-off-white-mca-5fd9ff99b5154db99052c4a619f901a2
+
+shoe-gold   ·   AIR FORCE 1 LOW OFF WHITE UNIVERSITY GOLD — SRUSH651 2th☑ (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
+https://sketchfab.com/3d-models/air-force-1-low-off-white-university-gold-99b2f70ce42e43318cdd68ba339c9c94
+
+shoe-sail   ·   AIR FORCE 1 LOW TRAVIS SCOTT sail — SRUSH651 2th☑ (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
+https://sketchfab.com/3d-models/air-force-1-low-travis-scott-sail-562a63c6185641fb898c48e9db06fc32
+
+shoe-balvin   ·   AIR JORDAN 1 RETRO HIGH J BALVIN — SRUSH651 2th☑ (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
+https://sketchfab.com/3d-models/air-jordan-1-retro-high-j-balvin-a2c4dc3f982b4547bd56a9ad17d2bfad
+
+shoe-lightning   ·   AIR JORDAN 4 LIGHTNING GS — SRUSH651 2th☑ (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
+https://sketchfab.com/3d-models/air-jordan-4-lightning-gs-9820d5bcb9e94dafa5a691c497a1af18
+
+shoe-aj12   ·   AJ 12 Basketball Sneakers — ℜ𝔢𝔞𝔩 𝔖𝔩𝔦𝔪 𝔖𝔥𝔞𝔡𝔶 (https://sketchfab.com/real_slimshady)
+https://sketchfab.com/3d-models/aj-12-basketball-sneakers-3bda4837b67e47cca67516b374bfa456
+
+shoe-aj13   ·   AJ 13 Basketball Sneakers — ℜ𝔢𝔞𝔩 𝔖𝔩𝔦𝔪 𝔖𝔥𝔞𝔡𝔶 (https://sketchfab.com/real_slimshady)
+https://sketchfab.com/3d-models/aj-13-basketball-sneakers-575c0eb595c04e1282438dd49534121e
+
+ball-hoop2   ·   Basketball — BenAissa_Karim (https://sketchfab.com/BenAissa_Karim)
+https://sketchfab.com/3d-models/basketball-ff3b7016740e403f902a7ee54b07ef52
+
+ball-hoop3   ·   Basketball — Scott VanArsdale (https://sketchfab.com/vanart)
+https://sketchfab.com/3d-models/basketball-e3c719662981472f8479031a074bc727
+
+ball-hoop4   ·   Basketball — Mateus Schwaab (https://sketchfab.com/Mehrus)
+https://sketchfab.com/3d-models/basketball-19f76a0df81747369acf46406b36afa6
+
+ball-hoop5   ·   Basketball — Lassi Kaukonen (https://sketchfab.com/thesidekick)
+https://sketchfab.com/3d-models/basketball-8d17cb0964334a6cbe4b0e293c238956
+
+ball-hoop1   ·   Basketball — 24fpsboy (https://sketchfab.com/ikagogava)
+https://sketchfab.com/3d-models/basketball-eb172b5f4e544f428c2bcd8d3f067a91
+
+shoe-blue   ·   蓝色耐克足球钉鞋blue Nike Soccer Cleat Shoes — lisenhao (https://sketchfab.com/lisenhao)
+https://sketchfab.com/3d-models/blue-nike-soccer-cleat-shoes-d3ee8ba087b842a2b6fa33994577e8c4
+
+kit-f-rio   ·   Botafogo 1995 - Camisa Titular Listrada — vitorfarias (https://sketchfab.com/vitorfarias)
+https://sketchfab.com/3d-models/botafogo-1995-camisa-titular-listrada-1fa83da560d2433fa4bd7cb39c93b78d
+
+kit-f-retro   ·   Camisa Internacional Retro Free — Tulio Portela (https://sketchfab.com/TulioPortela)
+https://sketchfab.com/3d-models/camisa-internacional-retro-free-b67a2c082f3d414ab50cd8f33a04a600
+
+kit-f-porto   ·   FC Porto Shirt — Carlos.Maciel (https://sketchfab.com/Carlos.Maciel)
+https://sketchfab.com/3d-models/fc-porto-shirt-132d995c35f1480889ff544734ca86cf
+
+ball-flight   ·   Football — menonsreegovind2009 (https://sketchfab.com/menonsreegovind2009)
+https://sketchfab.com/3d-models/football-7917f3c8825943f9b8f6072cff5007c1
+
+ball-retro   ·   FootBall — kdilipramprasath (https://sketchfab.com/kdilipramprasath)
+https://sketchfab.com/3d-models/football-72a3f17f6d0245ef9b047ff813c6f647
+
+ball-orbit   ·   football/soccer ball — MAD_DUDE (https://sketchfab.com/MAD_DUDE)
+https://sketchfab.com/3d-models/footballsoccer-ball-5311ede6883c4fb39f366f86559f58de
+
+ball-wave / ball-arrow / ball-alloy / ball-flux   ·   Footballs/Soccerballs (Lowpoly) — Vertex (https://sketchfab.com/vertex.)
+https://sketchfab.com/3d-models/footballssoccerballs-lowpoly-b6de97b1685e45c985f649fd9fab3d1a
+
+kit-f-colorado   ·   Internacional - Colorado de Porto Alegre — Tulio Portela (https://sketchfab.com/TulioPortela)
+https://sketchfab.com/3d-models/internacional-colorado-de-porto-alegre-a3b6443df09645568000bf64147ded19
+
+shoe-jubilee   ·   Jordan 11 jubilee — SRUSH651 2th☑ (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
+https://sketchfab.com/3d-models/jordan-11-jubilee-ea049a35918448ceaa276270f76adb67
+
+shoe-gym-red   ·   Jordan 9 gym red — SRUSH651 2th☑ (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
+https://sketchfab.com/3d-models/jordan-9-gym-red-24b66b4428f248c68fca17fdacd3f6b6
+
+shoe-xv   ·   Lebron XV Multi-Color and Black — Andre Bond Sr. (https://sketchfab.com/leadblacktech)
+https://sketchfab.com/3d-models/lebron-xv-multi-color-and-black-33efa1790c714de9a39596feb34b3cbc
+
+shoe-ten   ·   Nike 10 — Roberto Domínguez (https://sketchfab.com/vmmaniac)
+https://sketchfab.com/3d-models/nike-10-4aafecce626840b08b3977b7024c48fb
+
+shoe-adapt   ·   Nike Adapt BB Self Lacing Sneaker — brydaman (https://sketchfab.com/brydaman)
+https://sketchfab.com/3d-models/nike-adapt-bb-self-lacing-sneaker-efbdbdfa16b14fd497b31b71813fa022
+
+shoe-evo   ·   Puma Evo Power — danielemariana (https://sketchfab.com/danielemariana)
+https://sketchfab.com/3d-models/puma-evo-power-b95aaffb7f3c4f8697e47463993a6274
+
+ball-qatar   ·   Qatar 2022 Football Ball — TenTimesUkulele (https://sketchfab.com/tentimesukulele)
+https://sketchfab.com/3d-models/qatar-2022-football-ball-9a57e47f981045cdabf96149ab8c8d65
+
+shoe-scan   ·   Scanned Soccer Shoe — 3Digify (https://sketchfab.com/3digify)
+https://sketchfab.com/3d-models/scanned-soccer-shoe-e2a990cabcd44f5fb06ec0a7be8de410
+
+kit-f-ember   ·   Soccer jersey — Guitomic (https://sketchfab.com/g.bieche)
+https://sketchfab.com/3d-models/soccer-jersey-505135b60524470493ebe08f7a8718b7
+
+ball-gold   ·   "Trionda Elite Gold Football" — Hafeez Ahmed (https://sketchfab.com/HafeezAhmed)
+https://sketchfab.com/3d-models/trionda-elite-gold-football-41e32bd837f94bb8a29229d1343b7ba4
+
+kit-f-inter / kit-f-inter-ice   ·   Uniformes Internacional — Tulio Portela (https://sketchfab.com/TulioPortela)
+https://sketchfab.com/3d-models/uniformes-internacional-1f36dba81882462aa2694da69a3fbf5e
+
+shoe-zebra   ·   yeezy boost 350 v2 zebra — SRUSH651 2th☑ (https://sketchfab.com/THE-OFFICIAL-SRUSH651)
+https://sketchfab.com/3d-models/yeezy-boost-350-v2-zebra-f37e385be98c48c99cad6a53e2b29cdb
